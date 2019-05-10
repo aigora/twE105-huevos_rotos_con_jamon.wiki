@@ -1,8 +1,16 @@
 # **Objetivo**
-1. Ayudar al alumno a orientarse en la ETSIDI
+- Ayudar al alumno a orientarse en la ETSIDI
 
 # **Contenido del trabajo**
-1. Planos de la ETSIDI, con flecha interactiva mostrando el aula/despacho buscado 
-2. Base de datos que permite almacenar los datos de los alumnos registrados en el programa
-3. (Insertar comparacion de objetivos con resultado final)
- 
+- Planos de la ETSIDI, con flecha interactiva mostrando el aula/despacho deseado (_Insertar imagen de un plano_)
+- Base de datos que almacena los datos de los alumnos inscritos.
+- (_Insertar comparacion de objetivos con resultado final_)
+
+#**Funcionalidades Implementadas**
+-  El usuario podra Registrarse en una Base de Datos (_Insertar imagen de la opcion de registro_)
+-  En funcion de su grupo y de la hora el usuario podra optar entre 3 opciones:
+1. Que el programa señale en el mapa el aula donde el usuario tiene clase a la hora en la que se ha iniciado sesión.
+2. Que el programa señale en el mapa el aula o despacho al que el usuario desea dirijirse.
+3. Que el programa señale en el mapa el aula en el que el usuario tiene clase a la hora deseada
+
+#**
