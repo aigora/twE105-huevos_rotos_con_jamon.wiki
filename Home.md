@@ -6,11 +6,11 @@
 - Base de datos que almacena los datos de los alumnos inscritos.
 - (_Insertar comparacion de objetivos con resultado final_)
 
-#**Funcionalidades Implementadas**
--  El usuario podra Registrarse en una Base de Datos (_Insertar imagen de la opcion de registro_)
--  En funcion de su grupo y de la hora el usuario podra optar entre 3 opciones:
-1. Que el programa señale en el mapa el aula donde el usuario tiene clase a la hora en la que se ha iniciado sesión.
-2. Que el programa señale en el mapa el aula o despacho al que el usuario desea dirijirse.
-3. Que el programa señale en el mapa el aula en el que el usuario tiene clase a la hora deseada
+# **Funcionalidades Implementadas**
+1.  El usuario podra Registrarse en una Base de Datos (_Insertar imagen de la opcion de registro_)
+2. En funcion de su grupo y de la hora el usuario podra optar entre 3 opciones:
+- Que el programa señale en el mapa el aula donde el usuario tiene clase a la hora en la que se ha iniciado sesión.
+- Que el programa señale en el mapa el aula o despacho al que el usuario desea dirijirse.
+- Que el programa señale en el mapa el aula en el que el usuario tiene clase a la hora deseada
 
-#**
+# **
