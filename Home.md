@@ -34,6 +34,8 @@ Esta opción permite al alumno cerrar el programa.
 
 # **Tutorial**
 Al compilar y ejecutar el programa se abre este Menú Inicial:
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/menu%20de%20inicio.JPG)
+
 
 
 
