@@ -114,7 +114,7 @@ if (f.matricula[w]==a.matricula){
 return m.opcion;
 }
 ```
-- **Esta funcion guarda tu nombre y apellido en un doc de texto**
+- **Esta funcion guarda tu nombre y apellido en un documento de texto**
 ```
 int guarda_nomb_apelli(usuario a,FILE *pf1,FILE *pf2)
 {
@@ -159,7 +159,7 @@ pf2 = fopen("C:/Users/Diego/Desktop/trabajo/longitudstrings.txt", "a");
 
 }
 ```
-- **Esta funcion guarda en otro fichero el numero correspondiente a la carrera que hallas elegido en el registro de usuario**
+- **Esta funcion guarda en otro fichero el numero correspondiente a la carrera que hayas elegido en el registro de usuario**
 ```
 int seleccioncarrera(usuario a,FILE *pf){
 
@@ -177,7 +177,7 @@ pf = fopen("C:/Users/Diego/Desktop/trabajo/carreras.txt", "a");
 			fclose(pf);
 }
 ```
-- **Esta función que verifica si la matrícula ya existe cuando inicias sesión**
+- **Esta función verifica si la matrícula ya existe cuando inicias sesión**
 ```
 int	matriculaexistente(usuario a,contenido f,opciones m,int *x,FILE *pf){
 
