@@ -33,18 +33,47 @@ Cuando el alumno elige esta opción, se desplegara en la pantalla un texto expli
 Esta opción permite al alumno cerrar el programa.
 
 # **Tutorial**
-Al compilar y ejecutar el programa se abre este Menú Inicial:
+- Al compilar y ejecutar el programa se abre este Menú Inicial:
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/menu%20de%20inicio.JPG)
 
 
+- Si el alumno elige la opcion de nuevo usuario, aparece la siguiente ventana que podra rellenar comodamente con sus datos
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/nuevo_usuario_rellenando_datos.JPG)
 
+- A continuacion, le aparecera una nueva ventana preguntado al alumno su carrera, que debera elegir pulsando el numero correspondiente a su carrera
 
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/nuevo_usuario_rellenando_carrera.JPG)
 
+- Despues de Registrarse, el alumno sera reconducido al menu de Inicio. Para acceder a su perfil tiene que iniciar sesion, pulsando en la tecla 2 y le aparecera la siguiente ventana donde escribira su numero de matricula
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/al_iniciar_sesion.JPG)
 
+- Tras introducir su numero de matricula, se desplegara su menu personal donde podra acceder a diferentes funcionalidades:
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/despues_de_meter_los_datos_en_el_inicio_de_sesion.JPG)
 
+- Si el alumno desea ver su ficha con sus datos, tendra que pulsar en la tecla 1, a continuacion le aparecera la siguiente ventana:
 
-- En función de su grupo y de la hora el usuario podrá optar entre 3 opciones:
-1. Que el programa señale en el mapa el aula donde el usuario tiene clase a la hora en la que se ha iniciado sesión.
-2. Que el programa señale en el mapa el aula o despacho al que el usuario desea dirigirse.
-3. Que el programa señale en el mapa el aula en el que el usuario tiene clase a la hora deseada
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/tras_clicar_en_la_opcion_ver_mi_ficha.JPG)
+
+- Si el alumno desea saber que clase tiene, y a que hora, tendra que pulsar la tecla 2 y le aparecera la siguiente ventana en funcion de su clase y matricula
+
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/donde_hay_clase.JPG)
+
+- Si el alumno desea saber que dia y hora es, pulsará la tecla 4:
+
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/tras_clicar_en_la_opcion_ver_hora_y_dia.JPG)
+
+- Volvemos al Menu Inicial, si un alumno desea iniciar sesion con un numero de matricula que no ha sido registrado, el 
+programa no le deja avanzar y lo manda de vuelta al menu de inicio:
+
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/al_iniciar_sesion_con_un_numero_matricula_no_registrado.JPG)
+
+- Todvia en el Menu Inicial si un alumno intenta crear un nuevo usuario con un numero de matricula ya registrado el 
+programa no le deja avanzar y lo manda de vuelta al menu de inicio:
+
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/si_intentas_crear_un_nuevo_usuario_y_ya_existe_para_ese_numero_de_matricula.JPG)
+
+- En el Menu Inicial, si el alumno, intrigado por el programa que esta utilizando, desea obtener mas informacion sobre este ultimo, tendra que pulsar en la tecla 3y le aparecera una ventana con un mensaje explicativo:
+
+![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/al_darle_a_la_opcion_en_que_consiste.JPG)
+
 
