@@ -37,47 +37,47 @@ Esta opción permite al alumno cerrar el programa.
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/menu%20de%20inicio.JPG)
 
 
-- Si el alumno elige la opcion de nuevo usuario, aparece la siguiente ventana que podra rellenar comodamente con sus datos
+- Si el alumno elige la opción de nuevo usuario, aparece la siguiente ventana que podrá rellenar cómodamente con sus datos
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/nuevo_usuario_rellenando_datos.JPG)
 
-- A continuacion, le aparecera una nueva ventana preguntado al alumno su carrera, que debera elegir pulsando el numero correspondiente a su carrera
+- A continuación, le aparecerá una nueva ventana preguntado al alumno su carrera, que deberá elegir pulsando el numero correspondiente a su carrera
 
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/nuevo_usuario_rellenando_carrera.JPG)
 
-- Despues de Registrarse, el alumno sera reconducido al menu de Inicio. Para acceder a su perfil tiene que iniciar sesion, pulsando en la tecla 2 y le aparecera la siguiente ventana donde escribira su numero de matricula
+- Después de Registrarse, el alumno sera reconducido al menú de Inicio. Para acceder a su perfil tiene que iniciar sesión, pulsando en la tecla 2 y le aparecerá la siguiente ventana donde escribirá su numero de matricula
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/al_iniciar_sesion.JPG)
 
-- Tras introducir su numero de matricula, se desplegara su menu personal donde podra acceder a diferentes funcionalidades:
+- Tras introducir su numero de matricula, se desplegara su menú personal donde podrá acceder a diferentes funcionalidades:
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/despues_de_meter_los_datos_en_el_inicio_de_sesion.JPG)
 
-- Si el alumno desea ver su ficha con sus datos, tendra que pulsar en la tecla 1, a continuacion le aparecera la siguiente ventana:
+- Si el alumno desea ver su ficha con sus datos, tendrá que pulsar en la tecla 1, a continuación le aparecerá la siguiente ventana:
 
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/tras_clicar_en_la_opcion_ver_mi_ficha.JPG)
 
-- Si el alumno desea saber que clase tiene, y a que hora, tendra que pulsar la tecla 2 y le aparecera la siguiente ventana en funcion de su clase y matricula
+- Si el alumno desea saber que clase tiene, y a que hora, tendrá que pulsar la tecla 2 y le aparecerá la siguiente ventana en función de su clase y matricula
 
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/donde_hay_clase.JPG)
 
-- Si el alumno desea saber que dia y hora es, pulsará la tecla 4:
+- Si el alumno desea saber que día y hora es, pulsará la tecla 4:
 
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/tras_clicar_en_la_opcion_ver_hora_y_dia.JPG)
 
-- Volvemos al Menu Inicial, si un alumno desea iniciar sesion con un numero de matricula que no ha sido registrado, el 
-programa no le deja avanzar y lo manda de vuelta al menu de inicio:
+- Volvemos al Menú Inicial, si un alumno desea iniciar sesión con un numero de matricula que no ha sido registrado, el 
+programa no le deja avanzar y lo manda de vuelta al menú de inicio:
 
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/al_iniciar_sesion_con_un_numero_matricula_no_registrado.JPG)
 
-- Todvia en el Menu Inicial si un alumno intenta crear un nuevo usuario con un numero de matricula ya registrado el 
-programa no le deja avanzar y lo manda de vuelta al menu de inicio:
+- Todavía en el Menú Inicial si un alumno intenta crear un nuevo usuario con un numero de matricula ya registrado el 
+programa no le deja avanzar y lo manda de vuelta al menú de inicio:
 
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/si_intentas_crear_un_nuevo_usuario_y_ya_existe_para_ese_numero_de_matricula.JPG)
 
-- En el Menu Inicial, si el alumno, intrigado por el programa que esta utilizando, desea obtener mas informacion sobre este ultimo, tendra que pulsar en la tecla 3y le aparecera una ventana con un mensaje explicativo:
+- En el Menú Inicial, si el alumno, intrigado por el programa que esta utilizando, desea obtener mas información sobre este ultimo, tendrá que pulsar en la tecla 3 y le aparecerá una ventana con un mensaje explicativo:
 
 ![](https://github.com/aigora/twE105-huevos_rotos_con_jamon/blob/master/Images/al_darle_a_la_opcion_en_que_consiste.JPG)
 
-# **Funciones Ultilizadas**
-- **Esta  funcion verifica si existe la matricula cuando creas un usuario**
+# **Funciones Utilizadas**
+- **Esta  función verifica si existe la matricula cuando creas un usuario**
 ```
 int verificamatricula(usuario a,contenido f,opciones m,int *h, FILE *pf){
 int w=0;
@@ -114,7 +114,7 @@ if (f.matricula[w]==a.matricula){
 return m.opcion;
 }
 ```
-- **Esta funcion guarda tu nombre y apellido en un documento de texto**
+- **Esta función guarda tu nombre y apellido en un documento de texto**
 ```
 int guarda_nomb_apelli(usuario a,FILE *pf1,FILE *pf2)
 {
@@ -148,7 +148,7 @@ int guarda_nomb_apelli(usuario a,FILE *pf1,FILE *pf2)
 longitud lo sumara al del nombre para luego meterlo en el fichero "longitudstrings"*/
 a.longiapellido=strlen(a.nombre);
 /*calcula la longitud de el nombre dentro de la cadena alumno.nombre y ese valor de 
-longitud lo sumara al del apellido para luego meterlo en el fichero "longitudstrings"*/
+longitud lo sumará al del apellido para luego meterlo en el fichero "longitudstrings"*/
 a.longinombre=strlen(a.apellido);
 
 a.sumalongi=(a.longinombre+a.longiapellido+1);//el +1 es contandole un espacio entre el nombre y el apellido
@@ -159,7 +159,7 @@ pf2 = fopen("C:/Users/Diego/Desktop/trabajo/longitudstrings.txt", "a");
 
 }
 ```
-- **Esta funcion guarda en otro fichero el numero correspondiente a la carrera que hayas elegido en el registro de usuario**
+- **Esta función guarda en otro fichero el numero correspondiente a la carrera que hayas elegido en el registro de usuario**
 ```
 int seleccioncarrera(usuario a,FILE *pf){
 
@@ -201,23 +201,23 @@ else
 		
 	if(f.matricula[j]!=a.matricula)
 	{
-		/*añadimos un n el cual se suma 1 a si mismo cada vez que la matricula de inicio de sesion
+		/*añadimos un n el cual se suma 1 a si mismo cada vez que la matricula de inicio de sesión
 		 no concuerda con ninguna  matricula registrada y guardada en el vector matricula*/
 		n++;
 	}
 	/*Este else solo puede repetirse una vez máximo por que no hay dos matriculas iguales,
-	entonces la matricula correpondiente se haya en esta posición j y podremos determinar toda
-	 la demas información del usuario gracias a esta posición*/
+	entonces la matricula correspondiente se haya en esta posición j y podremos determinar toda
+	 la demás información del usuario gracias a esta posición*/
 	else posicion=j;
 		
 	}
 	if(n==100)
 		{
-			/*si la matricula no ha sido registrada el entero n sera igual a 100 porque en ningun momento 
-			se habra dado el caso del else posicion=j,n es 100 porque el vector matricula tiene dimension 100*/
+			/*si la matricula no ha sido registrada el entero n sera igual a 100 porque en ningún momento 
+			se habrá dado el caso del else posicion=j,n es 100 porque el vector matricula tiene dimensión 100*/
 		printf("\n\t\tNo existe registro con esa matricula");
 
-	//En ese caso cambiamos opcion por 1 para que se salga de nuevo al menu principal sin pasar por el if de la linea 122
+	//En ese caso cambiamos opción por 1 para que se salga de nuevo al menú principal sin pasar por el if de la linea 122
 	m.opcion=1;
 	//Simplemente para que al usuario le de tiempo a leer el mensaje
 	sleep(3);
@@ -258,7 +258,7 @@ int imprimir_datos_usuario(contenido f,int posicion,FILE *pf1,FILE *pf2,FILE *pf
 			fclose(pf2);
 	
 			pf1 = fopen("C:/Users/Diego/Desktop/trabajo/nombre.txt", "r");
-				//Aqui es donde imprimimos uno por uno los caracteres del intervalo descrito anteriormente para el nombre del usuario
+				//Aquí es donde imprimimos uno por uno los caracteres del intervalo descrito anteriormente para el nombre del usuario
 			if (pf1 == NULL)
 	{// Si el resultado es NULL mensaje de error
 	printf("Error al abrir el fichero.\n");
@@ -273,7 +273,7 @@ int imprimir_datos_usuario(contenido f,int posicion,FILE *pf1,FILE *pf2,FILE *pf
 				printf("%c",f.registro[h]);
 			}}
 				fclose(pf1);
-			//Aqui es donde imprimimos uno por uno los caracteres del intervalo descrito anteriormente para el apellido del usuario	
+			//Aquí es donde imprimimos uno por uno los caracteres del intervalo descrito anteriormente para el apellido del usuario	
 				printf("\n");
 				
 				
@@ -283,8 +283,8 @@ int imprimir_datos_usuario(contenido f,int posicion,FILE *pf1,FILE *pf2,FILE *pf
 		for(h=0;h<100;h++){
 				fscanf(pf3, "%i,",&f.carrera[h]);	
 			}
-					/*teniendo la posicion de la matricula elegida dentro del vector matricula,
-					obtenemos al mismo tiempo la posicion de la carrera elegida por dicho usuario en el vector carrera*/
+					/*teniendo la posición de la matricula elegida dentro del vector matricula,
+					obtenemos al mismo tiempo la posición de la carrera elegida por dicho usuario en el vector carrera*/
 					switch(f.carrera[posicion])
 					{
 					case 1: printf("Electrica");
@@ -304,26 +304,26 @@ int imprimir_datos_usuario(contenido f,int posicion,FILE *pf1,FILE *pf2,FILE *pf
 					getch();
 }
 ```
-- **Esta funcion dice donde hay clase dependiendo de el día de la semana que es**
+- **Esta función dice donde hay clase dependiendo de el día de la semana que es**
 ```
 clases(clase a,FILE *pf){
 	int h,r=0;
 	char lunes[10]="Monday",martes[10]="Tuesday",miercoles[10]="Wednesday",jueves[10]="Thursday",viernes[10]="Friday";
 
 
-/* funcion time que recibe como parametro un puntero nulo
+/* función time que recibe como parámetro un puntero nulo
 --> devuelve el tiempo en una variable de tipo time_t*/
 time_t t=time(0);
-/*funcion localtime recime como parametro un puntero 
+/*función localtime recibe como parámetro un puntero 
 t de variable time_t --> devuelve un puntero (horalocal) hacia la estructura de tipo tm*/	
 struct tm *local=localtime(&t);
-//definimos una cadena de caracteres dodne se va a almacenar la informacion final
+//definimos una cadena de caracteres donde se va a almacenar la información final
 char dia[10];
   
 strftime(dia,9,"%A",local);
 
 	pf = fopen("C:/Users/Diego/Desktop/trabajo/clase.txt","r");
-				//Aqui es donde imprimimos uno por uno los caracteres del intervalo descrito anteriormente para el nombre del usuario
+				//Aquí es donde imprimimos uno por uno los caracteres del intervalo descrito anteriormente para el nombre del usuario
 			if (pf == NULL)
 	{// Si el resultado es NULL mensaje de error
 	printf("Error al abrir el fichero.\n");
